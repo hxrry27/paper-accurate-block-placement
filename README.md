@@ -15,7 +15,8 @@ other project [tinker](https://modrinth.com/plugin/tinker)
 
 ## how it do
 - **version**: check [modrinth](https://modrinth.com/plugin/paper-accurate-block-placement) for all versions, current 
-build is 26.2, and i'm not currently backporting (considering it though as the downloads are picking up!)
+build is 26.2. If you are coming to this page from Dec. 2026 onwards the project is now archived, and the original
+plugin is back in active development [here](https://github.com/DungeonDev/PaperPolyglot) 
 - **server software**: paper, purpur and any other paper derivative ones like pufferfish etc.
 - **[packetevents](https://modrinth.com/plugin/packetevents)**: make sure you pick the compatible version 
 for your mc version, the abp version will work with that (26.2, 26.1 etc.)
@@ -24,8 +25,8 @@ provided you leave the config as 'v3' everything you want will be available to y
 settings on their default 'Auto' mode 
 
 ## credit
-the original implementation by [DungeonDev](https://github.com/DungeonDev/SpigotAccurateBlockPlacement) gets full credit 
-for this mod, where due. it stopped being updated, and so i just decided to take on the job :) 
+the original implementation by [DungeonDev](https://github.com/DungeonDev/PaperPolyglot) gets full credit 
+for this mod, where due. the time period where it stopped being updated, i just decided to take on the job :) 
 
 the packetevents migration and the `carpet:hello` handshake reply are ported from
 [mdw19873's fork](https://github.com/mdw19873/PaperAccurateBlockPlacement) — thanks for the work, really helped :)
